@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Murlidhar Holidays</title>
+  <style>
+    /* Reset + Fonts */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; background: #f5f7fa; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header { background: linear-gradient(135deg, #0066cc, #00c6ff); color: #fff; padding: 20px; text-align: center; }
+    header h1 { font-size: 2rem; }
+    header p { font-size: 1.2rem; }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+      height: 70vh;
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    .hero h2 { font-size: 2.5rem; background: rgba(0,0,0,0.4); padding: 10px 20px; border-radius: 10px; }
+
+    /* Packages */
+    section { padding: 40px 20px; text-align: center; }
+    h2 { margin-bottom: 20px; color: #0066cc; }
+
+    .packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: #fff; border-radius: 15px; overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .card h3 { padding: 15px; font-size: 1.3rem; }
+    .card p { padding: 0 15px 20px; font-size: 0.95rem; color: #666; }
+
+    /* About & Reviews */
+    .about, .reviews { max-width: 900px; margin: auto; }
+    .review {
+      background: #fff; margin: 15px 0; padding: 20px; border-radius: 12px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    }
+
+    /* Footer */
+    footer { background: #222; color: #ddd; text-align: center; padding: 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🌍 Murlidhar Holidays</h1>
+    <p>Explore Himachal, Manali, Dharamshala & Beyond</p>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h2>Your Journey Begins Here ✈️</h2>
+  </div>
+
+  <!-- Packages -->
+  <section>
+    <h2>Our Travel Packages</h2>
+    <div class="packages">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80" alt="Manali">
+        <h3>Manali Getaway</h3>
+        <p>3 Nights 4 Days – Snowy adventures, Solang Valley & Hadimba Temple.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=80" alt="Dharamshala">
+        <h3>Dharamshala Retreat</h3>
+        <p>4 Nights 5 Days – Monasteries, tea gardens & scenic views.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=80" alt="Shimla">
+        <h3>Shimla Escape</h3>
+        <p>2 Nights 3 Days – Ridge Road, Kufri, Mall Road strolls.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>Murlidhar Holidays is your trusted travel partner for Himachal & beyond. We bring premium packages with curated stays, guided tours, and adventures tailored to your dreams.</p>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <h2>Traveler Reviews</h2>
+    <div class="review">
+      <p>"The best trip to Manali I’ve ever had! Everything was smooth and memorable." – Ritu S.</p>
+    </div>
+    <div class="review">
+      <p>"Excellent service, amazing hotels, and unforgettable experiences. Highly recommend!" – Arjun T.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Murlidhar Holidays | Designed with ❤️ for travelers</p>
+  </footer>
+
+</body>
+</html>
